@@ -20,9 +20,6 @@ browser drop zone as a real PNG file. Snips expire on their own.
 > **Download:** grab `Perch-Setup-x.y.z.exe` from the
 > [latest release](https://github.com/dan0dev/perch/releases/latest) and run it. One click, no
 > admin rights, Windows 10 or 11. More at [perchwebsite.vercel.app](https://perchwebsite.vercel.app).
->
-> Free code signing provided by [SignPath.io](https://signpath.io), certificate by
-> [SignPath Foundation](https://signpath.org).
 
 ## Shortcuts
 
